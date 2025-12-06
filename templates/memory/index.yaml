@@ -1,0 +1,66 @@
+# Claude Recall Memory Index
+# This file is loaded at session start to understand available memories
+# Keep under 10KB - only store references, not content
+
+version: "1.0"
+created: "2025-01-01"
+last_updated: "2025-01-01"
+last_session: "2025-01-01"
+
+# Topic registry - what knowledge exists
+topics:
+  projects:
+    # - name: my-project
+    #   file: entities/projects/my-project.md
+    #   status: active
+    #   keywords: [web, react, api]
+
+  people:
+    # - name: jane-smith
+    #   file: entities/people/jane-smith.md
+    #   keywords: [client, acme]
+
+  systems:
+    # - name: production-db
+    #   file: entities/systems/production-db.md
+    #   keywords: [postgres, database]
+
+  decisions:
+    # - name: use-typescript
+    #   file: entities/decisions/use-typescript.md
+    #   keywords: [language, frontend]
+
+# Quick keyword lookup (for fast searching)
+keywords:
+  # api: [projects/my-project]
+  # database: [systems/production-db]
+
+# Recent activity (for continuity)
+recent_sessions:
+  # - date: "2025-01-01"
+  #   summary: "Initial setup"
+  #   files_touched: []
+
+# Active focus (what we're currently working on)
+active_focus:
+  project: null
+  context_file: active/working-context.md
+  priorities: []
+
+# Journal index
+journal:
+  earliest: null
+  latest: null
+  has_weekly: false
+  has_monthly: false
+
+# Archive index
+archives: []
+
+# Statistics
+stats:
+  total_entities: 0
+  total_journal_days: 0
+  estimated_size_kb: 5
+  last_consolidation: null
+  last_archive: null
